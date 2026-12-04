@@ -1,5 +1,5 @@
 CREATE TABLE books ( book_id INT PRIMARY KEY, title TEXT NOT NULL, genre TEXT, author TEXT NOT NULL, author_id INTEGER);
-CREATE TABLE authors ( author_id INTEGER PRIMARY KEY, name TEXT NOT NULL, birth_year INT);
+CREATE TABLE authors ( author_id INTEGER PRIMARY KEY, name TEXT NOT NULL, birth_year INT, country TEXT);
 CREATE TABLE quotes (quote_id INTEGER PRIMARY KEY, quote_text TEXT NOT NULL, book_id INT, author_id INT);
 SQLite-3.54 books.db-> ALTER TABLE books ADD COLUMN author TEXT NOT NULL;
 
@@ -94,8 +94,33 @@ WHERE
 
 
 
+UPDATE authors
+SET country = 'Norway'
+WHERE author_id = 1;
 
+UPDATE authors
+SET country = 'England'
+WHERE author_id = 2;
 
+UPDATE authors
+SET country = 'England'
+WHERE author_id = 3;
+
+UPDATE authors
+SET country = 'America'
+WHERE author_id = 4;
+
+UPDATE authors
+SET country = 'Sweden'
+WHERE author_id = 5;
+
+UPDATE authors
+SET country = 'America'
+WHERE author_id = 6;
+
+UPDATE authors
+SET country = 'Norway'
+WHERE author_id = 7;
 
 
 

@@ -16,6 +16,33 @@ INSERT INTO authors VALUES(4, 'Stephen King', 1947);
 INSERT INTO authors VALUES(5, 'Zlatan Ibrahimovich', 1981);
 INSERT INTO authors VALUES(6, 'Dan Brown', 1964);
 INSERT INTO authors VALUES(7, 'Ruben Eliassen', 1968);
+UPDATE authors
+SET country = 'Norway'
+WHERE author_id = 1;
+
+UPDATE authors
+SET country = 'England'
+WHERE author_id = 2;
+
+UPDATE authors
+SET country = 'England'
+WHERE author_id = 3;
+
+UPDATE authors
+SET country = 'America'
+WHERE author_id = 4;
+
+UPDATE authors
+SET country = 'Sweden'
+WHERE author_id = 5;
+
+UPDATE authors
+SET country = 'America'
+WHERE author_id = 6;
+
+UPDATE authors
+SET country = 'Norway'
+WHERE author_id = 7;
 
 INSERT INTO quotes VALUES(1, 'Det er slike ting som det er vanskelig å gjøre noe med det er vanskelig å juge med kroppsspråket', 1, 1);
 INSERT INTO quotes VALUES(2, 'Heller dårlig lykke enn ingen lykke', 2, 1);
